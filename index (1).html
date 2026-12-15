@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paramesh | B.Com student, leader, builder of calm systems</title>
+<meta name="description" content="Portfolio of M. Angala Parameswari (Paramesh), third-year B.Com student at St. Xavier's College, Palayamkottai. Projects, skills and journey on a floating voxel island.">
+<meta name="theme-color" content="#e9f1ff">
+<link rel="canonical" href="https://m-angala-parameswari-portfolio.vercel.app">
+<meta property="og:title" content="Paramesh | Voxel Island portfolio">
+<meta property="og:url" content="https://m-angala-parameswari-portfolio.vercel.app">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9f1ff;--sf:#fff;--tx:#1b2a4a;--ac:#256a9f;--ac2:#c42659;--acb:#2f7fc1;--pk:#e2366b;--ln:#c3d8f3;--on:#fff;--sh:#9fc1ea;--h:'Lilita One','Trebuchet MS',system-ui,sans-serif;--b:'Nunito',system-ui,sans-serif}
+body.secret{--bg:#1b2a4a;--sf:#243660;--tx:#e9f1ff;--ac:#8cc2ee;--ac2:#ff8fb0;--ln:#3a4d75;--on:#1b2a4a;--sh:#121c33}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scrollbar-color:var(--acb) var(--bg)}
+::-webkit-scrollbar{width:12px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--acb);border:3px solid var(--bg);border-radius:8px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 1.0625rem/1.65 var(--b);overflow-x:hidden;transition:background .6s,color .6s}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.05;margin:0}
+a{color:var(--ac)}:focus-visible{outline:3px solid var(--ac2);outline-offset:3px;border-radius:6px}
+.v{position:absolute;width:0;height:0;overflow:hidden}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(4rem,10vw,8rem) 0}
+.sign{display:inline-block;font-size:clamp(1.9rem,6vw,3rem);color:var(--on);background:var(--ac);padding:.2em .6em;border-radius:10px;box-shadow:0 5px 0 var(--sh),inset 0 -4px 0 rgba(0,0,0,.12);position:relative;margin-bottom:2rem;background-image:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.1) 22px 24px)}
+.sign:before,.sign:after{content:"";position:absolute;bottom:-16px;width:10px;height:14px;background:var(--ac)}.sign:before{left:18%}.sign:after{right:18%}
+.panel{background:var(--sf);border-radius:18px;padding:1.5rem;box-shadow:0 6px 0 var(--sh);transition:transform .2s}
+.panel:hover{transform:translateY(-4px)}.panel:active{transform:translateY(1px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.5rem 1.6rem;font:400 1.15rem var(--h);border-radius:12px;text-decoration:none;color:var(--on);background:var(--ac);box-shadow:0 5px 0 var(--sh);transition:transform .15s;border:0;cursor:pointer}
+.btn.alt{background:var(--sf);color:var(--ac2);outline:3px solid var(--ac2);outline-offset:-3px}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:translateY(3px)}
+.rv{opacity:1}.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+/* opening */
+#wave{position:fixed;inset:0;z-index:100;background:var(--acb);transform:translateY(100%);animation:surge 2.2s cubic-bezier(.6,0,.3,1) forwards}
+#wave:before{content:"";position:absolute;left:0;right:0;top:-70px;height:72px;background:radial-gradient(circle at 36px 72px,var(--acb) 35px,transparent 36px) 0 0/72px 72px repeat-x}
+#wave:after{content:"";position:absolute;left:0;right:0;top:-96px;height:30px;background:radial-gradient(circle at 36px 72px,var(--pk) 35px,transparent 36px) 36px 0/72px 72px repeat-x;opacity:.0}
+@keyframes surge{0%{transform:translateY(100%);visibility:visible}42%{transform:translateY(-6%)}60%{transform:translateY(-6%)}99%{transform:translateY(-120%);visibility:visible}100%{transform:translateY(-120%);visibility:hidden}}
+#skip{position:fixed;z-index:101;right:1rem;bottom:1rem;min-height:44px;padding:0 1.2rem;font:400 1rem var(--h);background:#fff;color:#1b2a4a;border:0;border-radius:10px;cursor:pointer;animation:gone 0s 2.2s forwards}
+@keyframes gone{to{visibility:hidden}}
+.done #wave,.done #skip{display:none}
+/* hero */
+header.top{position:absolute;z-index:5;top:0;left:0;right:0;padding:1rem 0}
+.logo{width:56px;height:56px;border:0;background:none;cursor:pointer;padding:4px}
+.hero{position:relative;min-height:100svh;padding:5.5rem 0 0;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hero .wrap{position:relative;z-index:3;display:grid;gap:1rem;align-items:center}
+.hero h1{font-size:clamp(4.2rem,22vw,10rem);color:var(--ac);letter-spacing:-.01em;text-shadow:0 .05em 0 var(--sf),0 .09em 0 var(--sh)}
+.hero p.one{font-size:clamp(1.15rem,3.5vw,1.5rem);max-width:22ch;margin:.3rem 0 1.2rem;font-weight:800}
+.hero .cta{display:flex;gap:.9rem;flex-wrap:wrap}
+.lay{position:absolute;left:0;right:0;pointer-events:none;transform:translate3d(calc(var(--mx,0)*var(--d)*1px),calc(var(--my,0)*var(--d)*1px),0)}
+.lay.far{top:8%;--d:-6}.lay.near{bottom:0;--d:14;z-index:4}
+.cloud{position:absolute;fill:var(--sf);opacity:.85;animation:drift 40s linear infinite}
+@keyframes drift{from{transform:translateX(-120px)}to{transform:translateX(110vw)}}
+.isl{position:relative;z-index:2;width:min(92vw,500px);margin:0 auto;transform:translate3d(calc(var(--mx,0)*var(--d)*1px),calc(var(--my,0)*var(--d)*1px),0);--d:-10}
+.isl svg{display:block;width:100%;overflow:visible;animation:fl 5s ease-in-out infinite;cursor:pointer;touch-action:manipulation}
+@keyframes fl{50%{transform:translateY(-14px)}}
+.b{transition:transform .35s,opacity .35s}.b.m{transform:translateY(-40px);opacity:0}
+.fall{animation:fall 1.4s linear infinite}@keyframes fall{from{transform:translateY(-4px);opacity:1}to{transform:translateY(30px);opacity:0}}
+.mine{display:flex;gap:.8rem;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;margin-top:.5rem}
+.mine button{min-height:44px;padding:0 1rem;border:0;border-radius:10px;background:var(--sf);color:var(--ac);font:800 .9rem var(--b);box-shadow:0 3px 0 var(--sh);cursor:pointer}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.1fr 1fr}.hero h1{margin-left:-.04em}}
+/* about */
+.house{max-width:640px;margin:0 auto}
+.roof{display:block;width:calc(100% + 28px);margin:-3.6rem -14px 0;height:70px}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1rem 0 0}
+.chips li{background:var(--bg);padding:.3rem .9rem;border-radius:8px;font-weight:800;font-size:.95rem}
+.house .panel{margin-top:70px;padding-top:2rem;position:relative}
+/* skills */
+.grp{margin-bottom:2.2rem}.grp h3{font-size:1.5rem;margin-bottom:.8rem;color:var(--ac)}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem;background:var(--tx);padding:.7rem;border-radius:14px;box-shadow:0 6px 0 var(--sh)}
+body.secret .bar{background:#121c33}
+.slot{width:calc(50% - .3rem);min-height:92px;background:var(--sf);border:3px solid var(--ln);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.4rem;text-align:center;font-weight:800;font-size:.88rem;line-height:1.2;transition:transform .15s}
+.slot:hover{transform:translateY(-4px)}.slot:active{transform:scale(.96)}
+.slot svg{width:38px;height:36px;margin-bottom:.2rem}.slot.top{border-color:var(--ac2)}.slot em{font-style:normal;color:var(--ac2);font-size:.78rem}
+@media(min-width:620px){.slot{width:112px}}
+/* projects */
+.grid{display:grid;gap:1.4rem}@media(min-width:820px){.grid{grid-template-columns:repeat(3,1fr)}}
+.bld h3{font-size:1.5rem;margin:.6rem 0}.bld dt{font-weight:800;color:var(--ac)}.bld dd{margin:0 0 .6rem}
+.bld svg{width:64px;height:64px}.tools{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:0 0 .8rem}.tools li{background:var(--bg);border-radius:6px;padding:0 .6rem;font-size:.85rem;font-weight:800}
+.bld a{display:inline-flex;min-height:44px;align-items:center;font-weight:800;margin-right:1rem}
+/* journey */
+.tl{list-style:none;margin:0;padding:0 0 0 1rem;position:relative}
+.tl li{position:relative;padding:0 0 3rem 4.2rem}.tl li:last-child{padding-bottom:0}
+.tl li:before{content:"";position:absolute;left:25px;top:50px;bottom:-4px;width:8px;background:repeating-linear-gradient(var(--ac) 0 10px,var(--ln) 10px 14px);border-radius:4px}.tl li:last-child:before{display:none}
+.tl svg{position:absolute;left:-4px;top:-4px;width:64px;height:60px}
+.tl h3{font-size:1.4rem}.tl time{font-weight:800;color:var(--ac2)}.tl p{margin:.2rem 0 0;max-width:52ch}
+/* beyond */
+.two{display:grid;gap:1.4rem}@media(min-width:700px){.two{grid-template-columns:1fr 1fr}}
+.two svg{width:80px;height:80px}
+/* contact */
+.mail{display:grid;gap:1.5rem;align-items:center}@media(min-width:760px){.mail{grid-template-columns:1fr 1fr}}
+.mail svg{width:min(100%,300px);margin:auto;display:block}.links{display:grid;gap:.8rem;max-width:340px}
+.flag{transform-origin:15px 60px;transition:transform .4s}.mail:hover .flag{transform:rotate(-60deg)}
+footer{background:var(--tx);color:#e9f1ff;padding:2.2rem 0 4rem;text-align:center;position:relative}
+body.secret footer{background:#121c33}footer p{margin:.2rem 0}footer .row{display:flex;justify-content:center;gap:4px;margin-bottom:1rem}
+footer .row i{width:26px;height:26px;background:#6d93c4;border-bottom:5px solid #3b5f90;border-radius:3px}
+footer a{color:#8cc2ee}
+/* secret */
+#sec{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
+#sec svg{position:absolute;top:-60px;width:36px;height:40px;animation:rain linear forwards}
+@keyframes rain{to{transform:translateY(115vh) rotate(25deg)}}
+#chest{position:fixed;z-index:70;left:50%;bottom:1rem;width:min(92vw,420px);transform:translate(-50%,160%);transition:transform .6s;background:var(--sf);border-radius:18px;padding:1.2rem;box-shadow:0 6px 0 var(--sh);text-align:center}
+body.secret #chest{transform:translate(-50%,0)}#chest h2{font-size:1.6rem;color:var(--ac2)}#chest p{margin:.4rem 0 1rem}
+#chest .btn{margin:.2rem}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#wave,#skip{display:none}.js .rv{opacity:1;transform:none}.lay,.isl{transform:none}}
+</style>
+</head>
+<body>
+<svg class="v" aria-hidden="true"><defs>
+<g id="cb"><path d="M0 0 20 10 0 20-20 10Z" fill="var(--t,#fff)"/><path d="M-20 10 0 20V40L-20 30Z" fill="var(--l,#c3d8f3)"/><path d="M0 20 20 10V30L0 40Z" fill="var(--r,#9fc1ea)"/></g>
+<g id="cl"><path d="M10 40h10V30h10V20h20v-10h30v10h20v10h10v10z"/></g>
+</defs></svg>
+<button id="skip" type="button">Skip</button><div id="wave" aria-hidden="true"></div>
+
+<header class="top"><div class="wrap">
+<button class="logo" id="logo" type="button" aria-label="Paramesh logo"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#2f7fc1;--l:#236a9f;--r:#1b567f"/><text x="0" y="16" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="17" fill="#fff">P</text></svg></button>
+</div></header>
+
+<main>
+<section class="hero" id="top" style="padding-top:5.5rem">
+<div class="lay far" aria-hidden="true">
+<svg class="cloud" style="top:0;left:0" width="130" viewBox="0 0 130 50"><use href="#cl"/></svg>
+<svg class="cloud" style="top:90px;left:0;animation-delay:-18s;animation-duration:55s" width="90" viewBox="0 0 130 50"><use href="#cl"/></svg>
+<svg style="position:absolute;top:150px;right:6%;opacity:.55" width="120" viewBox="-30 -2 60 60"><use href="#cb" style="--t:#bcdcf7;--l:#9fc1ea;--r:#8cc2ee" transform="translate(0 0)"/><use href="#cb" style="--t:#fff;--l:#c3d8f3;--r:#9fc1ea" transform="translate(0 -20)"/></svg>
+</div>
+<div class="wrap">
+<div>
+<h1>Paramesh</h1>
+<p class="one"><!-- EDIT: sample -->Commerce student who turns messy numbers into calm plans.</p>
+<div class="cta"><a class="btn" href="#projects">See my work</a><a class="btn alt" href="#contact">Say hi</a></div>
+</div>
+<div class="isl">
+<svg id="island" viewBox="0 0 400 300" role="img" aria-label="A floating isometric voxel island with trees, a waterfall, a tiny house and a sign reading Paramesh. Click blocks to mine them."></svg>
+<div class="mine"><span>Blocks mined: <b id="cnt">0</b></span><button id="rebuild" type="button">Rebuild</button></div>
+</div>
+</div>
+<div class="lay near" aria-hidden="true"><svg viewBox="0 0 400 40" preserveAspectRatio="none" width="100%" height="40"><path d="M0 40V26h40v-8h60v8h80v-12h50v12h70v-8h50v8h50V40z" fill="var(--sf)"/></svg></div>
+</section>
+
+<section id="about"><div class="wrap"><h2 class="sign rv">About</h2>
+<div class="house rv">
+<svg class="roof" viewBox="0 0 300 70" aria-hidden="true" style="position:relative;z-index:1;margin-bottom:-70px"><path d="M0 70 150 4 300 70Z" fill="#e2366b"/><path d="M0 70 150 4V70Z" fill="#c42659"/><path d="M20 70 150 14 280 70" stroke="#ef6f97" stroke-width="4" fill="none" stroke-dasharray="14 10"/></svg>
+<div class="panel">
+<p>I study commerce at St. Xavier's, Palayamkottai. I like clear books, steady teams and food made from scratch.</p>
+<p>Friends call me chill. It helps. People think better around calm.</p>
+<ul class="chips"><li>B.Com, third year</li><li>Tirunelveli</li><li>Next: higher studies</li></ul>
+</div></div></div></section>
+
+<section id="skills"><div class="wrap"><h2 class="sign rv">Skills</h2>
+<div class="grp rv"><h3>Leading</h3><div class="bar">
+<div class="slot top"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#ef6f97;--l:#e2366b;--r:#b82257"/></svg>Leadership<em>Strongest</em></div>
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#6d93c4;--l:#4e75a8;--r:#3b5f90"/></svg>Team coordination</div>
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#6d93c4;--l:#4e75a8;--r:#3b5f90"/></svg>Event planning</div></div></div>
+<div class="grp rv"><h3>Commerce</h3><div class="bar">
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#3f8fd0;--l:#2f7fc1;--r:#236a9f"/></svg>Accounting basics</div>
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#3f8fd0;--l:#2f7fc1;--r:#236a9f"/></svg>Excel</div>
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#3f8fd0;--l:#2f7fc1;--r:#236a9f"/></svg>Tally</div>
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#3f8fd0;--l:#2f7fc1;--r:#236a9f"/></svg>Cost sheets</div></div></div>
+<div class="grp rv"><h3>Voice</h3><div class="bar">
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#bcdcf7;--l:#8cc2ee;--r:#6fb0e6"/></svg>Public speaking</div>
+<!-- EDIT: sample --><div class="slot"><svg viewBox="-24 -2 48 44"><use href="#cb" style="--t:#bcdcf7;--l:#8cc2ee;--r:#6fb0e6"/></svg>Report writing</div></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap"><h2 class="sign rv">Projects</h2>
+<div class="grid">
+<!-- EDIT: sample -->
+<article class="panel bld rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#ef6f97;--l:#e2366b;--r:#b82257"/></svg><h3>Fest Budget Book</h3><dl>
+<dt>Problem</dt><dd>The department fest ran on scattered notes. Spending was hard to track.</dd>
+<dt>Built</dt><dd>A shared budget and expense book with live balances per team.</dd>
+<dt>Outcome</dt><dd>Closed the fest on budget. The department reused the book.</dd></dl>
+<ul class="tools"><li>Excel</li><li>Tally</li></ul><a href="#">Case study</a><a href="#">Files</a></article>
+<!-- EDIT: sample -->
+<article class="panel bld rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#3f8fd0;--l:#2f7fc1;--r:#236a9f"/></svg><h3>Home Kitchen Costing</h3><dl>
+<dt>Problem</dt><dd>A neighbour's home food business priced by guess.</dd>
+<dt>Built</dt><dd>A per-dish cost sheet covering ingredients, gas and time, with a fair price for each.</dd>
+<dt>Outcome</dt><dd>Two dishes were repriced. Margins became visible.</dd></dl>
+<ul class="tools"><li>Excel</li><li>Cost accounting</li></ul><a href="#">Case study</a><a href="#">Sheet</a></article>
+<!-- EDIT: sample -->
+<article class="panel bld rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#bcdcf7;--l:#8cc2ee;--r:#6fb0e6"/></svg><h3>Savings Circle Study</h3><dl>
+<dt>Problem</dt><dd>Little is written about how local families save in small groups.</dd>
+<dt>Built</dt><dd>A field survey of nearby households, with a short report on habits and trust.</dd>
+<dt>Outcome</dt><dd>Presented at a department seminar.</dd></dl>
+<ul class="tools"><li>Survey design</li><li>Excel</li><li>Word</li></ul><a href="#">Report</a><a href="#">Slides</a></article>
+</div></div></section>
+
+<section id="journey"><div class="wrap"><h2 class="sign rv">Journey</h2>
+<ol class="tl">
+<li class="rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#fff;--l:#c3d8f3;--r:#9fc1ea"/></svg><time>2024</time><h3>Joined B.Com</h3><p>St. Xavier's College (Autonomous), Palayamkottai.</p></li>
+<!-- EDIT: sample --><li class="rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#6d93c4;--l:#4e75a8;--r:#3b5f90"/></svg><time>2025</time><h3>Class representative</h3><p>Voice of the batch. Ran the Commerce Association's events desk.</p></li>
+<!-- EDIT: sample --><li class="rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#3f8fd0;--l:#2f7fc1;--r:#236a9f"/></svg><time>2025</time><h3>Summer internship</h3><p>Four weeks at a local accounts firm. Entries, ledgers, filing.</p></li>
+<!-- EDIT: sample --><li class="rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#ef6f97;--l:#e2366b;--r:#b82257"/></svg><time>2026</time><h3>Two recognitions</h3><p>Best project, department seminar. Second place, inter-department dance.</p></li>
+<li class="rv"><svg viewBox="-24 -2 48 44" aria-hidden="true"><use href="#cb" style="--t:#bcdcf7;--l:#8cc2ee;--r:#6fb0e6"/></svg><time>2027</time><h3>Higher studies</h3><p>The next island.</p></li>
+</ol></div></section>
+
+<section id="beyond"><div class="wrap"><h2 class="sign rv">Beyond code</h2>
+<div class="two">
+<div class="panel rv"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 36h52v14a16 16 0 0 1-16 16H30A16 16 0 0 1 14 50Z" fill="#2f7fc1"/><path d="M8 36h64v6H8Z" fill="#236a9f"/><path d="M30 28c-4-6 4-8 0-14M42 28c-4-6 4-8 0-14M54 28c-4-6 4-8 0-14" stroke="#e2366b" stroke-width="4" fill="none" stroke-linecap="round"/></svg><h3>Cooking</h3><p>Slow pots, fresh spice. A kitchen is a good place to lead.</p></div>
+<div class="panel rv"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="14" r="8" fill="#e2366b"/><path d="M40 24v26M40 32 20 22M40 32 62 42M40 50 26 70M40 50 58 62" stroke="#2f7fc1" stroke-width="8" stroke-linecap="round" fill="none"/></svg><h3>Dance</h3><p>Rhythm, practice, stage nerves. It teaches timing.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><h2 class="sign rv">Contact</h2>
+<div class="mail rv">
+<svg viewBox="0 0 300 220" role="img" aria-label="A mailbox on a wooden dock"><path d="M0 170h300v20H0Z" fill="#4a5f8c"/><path d="M0 190h300v14H0Z" fill="#26385c"/><path d="M40 170h8v34h-8M252 170h8v34h-8" fill="#33476f"/><rect x="140" y="90" width="14" height="80" fill="#33476f"/><rect x="95" y="30" width="110" height="64" rx="30" fill="#2f7fc1"/><rect x="95" y="64" width="110" height="30" fill="#236a9f"/><rect x="120" y="58" width="50" height="8" rx="4" fill="#1b567f"/><g class="flag"><rect x="205" y="45" width="8" height="40" fill="#e2366b" transform="translate(-4 0)"/><rect x="209" y="45" width="28" height="16" fill="#e2366b" transform="translate(-4 0)"/></g></svg>
+<div class="links"><a class="btn" href="mailto:Parameswarimani8@gmail.com">Email me</a><!-- EDIT: sample --><a class="btn alt" href="#">LinkedIn</a><!-- EDIT: sample --><a class="btn alt" href="#">GitHub</a></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="row" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<p>M. Angala Parameswari &middot; <span id="yr">2026</span></p><p><a href="#top">Back to the island</a></p></div></footer>
+
+<div id="sec" aria-hidden="true"></div>
+<div id="chest" role="status" aria-live="polite"><svg viewBox="0 0 80 56" width="80" aria-hidden="true"><path d="M8 24h64v28H8Z" fill="#33476f"/><path d="M8 24c0-14 64-14 64 0Z" fill="#4a5f8c"/><rect x="34" y="22" width="12" height="14" rx="2" fill="#e2366b"/></svg>
+<h2>Secret level</h2><p>The chest holds one recipe and one dance step. Ask, and they are yours.</p>
+<a class="btn" href="mailto:Parameswarimani8@gmail.com?subject=Secret%20level">Ask for them</a><button class="btn alt" id="exit" type="button">Leave</button></div>
+
+<script>
+(function(){
+var d=document,R=document.documentElement;R.classList.add('js');
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function done(){d.body.classList.add('done')}
+d.getElementById('skip').onclick=done;setTimeout(done,2400);
+// island
+var C={snow:['#fff','#c3d8f3','#9fc1ea'],rock:['#6d93c4','#4e75a8','#3b5f90'],wood:['#4a5f8c','#33476f','#26385c'],leaf:['#3f8fd0','#2f7fc1','#236a9f'],water:['#bcdcf7','#8cc2ee','#6fb0e6'],roof:['#ef6f97','#e2366b','#b82257'],wall:['#fff','#e3ecfb','#cfdcf2']};
+var L=[],i,j,k;
+function add(a,b,c,t){L.push([a,b,c,t])}
+for(i=0;i<5;i++)for(j=0;j<5;j++){add(i,j,0,(i==4&&j==1)?'water':'snow');add(i,j,-1,(i==4&&j==1)?'water':'rock')}
+for(i=1;i<4;i++)for(j=1;j<4;j++)add(i,j,-2,'rock');add(2,2,-3,'rock');
+add(1,1,1,'wall');add(1,2,1,'wall');add(1,1,2,'roof');add(1,2,2,'roof');
+add(3,3,1,'wood');add(3,3,2,'leaf');add(3,3,3,'leaf');add(0,3,1,'wood');add(0,3,2,'leaf');add(3,0,1,'wood');add(3,0,2,'leaf');
+L.sort(function(a,b){return(a[0]+a[1]+a[2])-(b[0]+b[1]+b[2])||a[2]-b[2]});
+var svg=d.getElementById('island');
+function build(){var h='';
+L.forEach(function(c){var p=C[c[3]];h+='<g transform="translate('+(200+(c[0]-c[1])*20)+' '+(90+(c[0]+c[1])*10-c[2]*20)+')"><use class="b" href="#cb" style="--t:'+p[0]+';--l:'+p[1]+';--r:'+p[2]+'"/></g>'});
+h+='<g aria-hidden="true" stroke="#bcdcf7" stroke-width="4" stroke-linecap="round"><path class="fall" d="M262 186v8"/><path class="fall" style="animation-delay:-.5s" d="M270 182v8"/><path class="fall" style="animation-delay:-.9s" d="M278 178v8"/></g>';
+h+='<g aria-hidden="true"><rect x="187" y="220" width="8" height="20" fill="#33476f"/><rect x="140" y="188" width="120" height="38" rx="6" fill="#4a5f8c"/><rect x="140" y="218" width="120" height="8" rx="4" fill="#26385c"/><text x="200" y="215" text-anchor="middle" font-family="Lilita One,sans-serif" font-size="26" fill="#fff">Paramesh</text></g>';
+h+='<rect x="156" y="132" width="10" height="16" rx="2" fill="#26385c" aria-hidden="true"/>';
+svg.innerHTML=h;n=0;cnt.textContent=0}
+var cnt=d.getElementById('cnt'),n=0;build();
+svg.addEventListener('click',function(e){var t=e.target;if(t.classList&&t.classList.contains('b')&&!t.classList.contains('m')){t.classList.add('m');cnt.textContent=++n}});
+d.getElementById('rebuild').onclick=build;
+// parallax
+var hero=d.querySelector('.hero');
+if(!rm)hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5).toFixed(3));hero.style.setProperty('--my',((e.clientY-r.top)/r.height-.5).toFixed(3))});
+['far','near'].forEach(function(){});
+hero.querySelectorAll('.lay,.isl').forEach(function(el){el.style.setProperty('--mx','var(--mx)')});
+// reveal
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+d.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+d.getElementById('yr').textContent=new Date().getFullYear();
+// secret level
+var sec=d.getElementById('sec'),on=false;
+function toggle(f){on=f;d.body.classList.toggle('secret',f);R.style.setProperty('color-scheme',f?'dark':'light');
+d.querySelector('meta[name=theme-color]').content=f?'#1b2a4a':'#e9f1ff';sec.innerHTML='';
+if(f&&!rm){var cs=['snow','leaf','roof','water'];for(var q=0;q<22;q++){var p=C[cs[q%4]];sec.insertAdjacentHTML('beforeend','<svg viewBox="-24 -2 48 44" style="left:'+(Math.random()*95)+'%;animation-duration:'+(3+Math.random()*3)+'s;animation-delay:'+(Math.random()*2)+'s"><use href="#cb" style="--t:'+p[0]+';--l:'+p[1]+';--r:'+p[2]+'"/></svg>')}}
+if(f)d.getElementById('exit').focus()}
+d.getElementById('exit').onclick=function(){toggle(false)};
+var K=[38,38,40,40,37,39,37,39,66,65],pos=0,clicks=0,ct;
+d.addEventListener('keydown',function(e){pos=(e.keyCode==K[pos])?pos+1:(e.keyCode==K[0]?1:0);if(pos==K.length){pos=0;toggle(!on)}});
+d.getElementById('logo').onclick=function(){clicks++;clearTimeout(ct);ct=setTimeout(function(){clicks=0},1500);if(clicks>=5){clicks=0;toggle(!on)}};
+})();
+</script>
+</body>
+</html>
